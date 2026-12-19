@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /list/
+Sitemap: https://movixa.github.io/movixa/sitemap.xml
